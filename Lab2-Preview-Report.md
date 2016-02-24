@@ -9,7 +9,9 @@
  U-Boot不仅仅支持嵌入式Linux系统的引导，它还支持NetBSD, VxWorks, QNX, RTEMS, ARTOS, LynxOS, android嵌入式操作系统。但它对Linux的支持最完善，并且具有较高的可靠性和稳定性，这或许是我们选择U-boot作为Bootloader的原因。
 * **Questions about the topic or our lab**
  暂时没有什么问题。
-###  How to boot embedded Linux with prebuilt kernel and rootfs by U-boot.
+
+
+### How to boot embedded Linux with prebuilt kernel and rootfs by U-boot.
 * **Introdution**
  嵌入式linux内核和根文件系统可以存放在各种可能的存储设备中，我们常见的存储设备有硬盘，U盘，SD卡，Flash，还可以借助网络将其存储到远程机器上，通过网络传输协议将数据下载到开发板中。由于存储设备的不同产生了多种加载引导linux内核的方式。
 * **Related parts of our lab**  
