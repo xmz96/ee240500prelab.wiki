@@ -1,7 +1,7 @@
 # Lab2 Preview Report 
 ### Topics
-*Introduce U-boot（Universal Boot Loader）
-*How to boot embedded Linux for Nitrogen6X with prebuilt kernel and rootfs by U-boot.
+* Introduce U-boot（Universal Boot Loader）
+* How to boot embedded Linux for Nitrogen6X with prebuilt kernel and rootfs by U-boot.
 ###Introduce U-boot（Universal Boot Loader）
 * **Introdution**
  U-boot是一种普遍用于嵌入式系统中的Bootloader,Bootloader是在操作系统运行之前执行的一小段程序，通过它，我们可以初始化硬件设备、建立内存空间的映射表，从而建立适当的软硬件环境，为最终调用操作系统内核做好准备。Boot Loader的主要运行任务就是将内核映象从硬盘上读到RAM中，然后跳转到内核的入口点去运行，即开始启动操作系统。Universal有两层含义：一是支持尽可能多的嵌入式OS，二是支持尽可能多的嵌入式处理器。它还具有较高的可靠性和稳定性，高度灵活的功能设置，以及较为丰富的开发调试文档与强大的网络技术支持。
