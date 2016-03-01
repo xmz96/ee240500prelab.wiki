@@ -9,6 +9,7 @@
 * **Related parts of our lab**  
  我们要在PC机上编译出能在ARM平台上运行的程序，因此安装由Codesourcery公司提供的ARM GCC(GNU Compiler Collection for ARM)工具。首先将ARM GCC安装到PC机上，然后通过Kermit以及TFTP联接PC机和板子，即可在PC机上编译出能在板子上执行的程序。
 * **Questions about the topic or our lab**
+  
  1.hard float与soft float的区别？
  2.1.3中make指令的用法及其含义？
 
@@ -20,4 +21,5 @@
 * **Related parts of our lab** 
  OpenCV全称Open Source Computer Vision Library,是一个用于图像处理、分析、机器视觉方面的跨平台开源函数库，可以运行在Linux、Windows和Mac OS操作系统上。在本次实验中，我们需要将OpenCV安装到准备好的rootfs directory中，然后使用CMake将OpenCV设定为 auto cross-compile.
 * **Questions about the topic or our lab**
+ 
  暂时没有问题。
