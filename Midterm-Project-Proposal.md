@@ -19,6 +19,7 @@
  * **software** 
 Ubuntu、Javascript、Visual C++、HTML5、(OpenCV)
  * **hardware** 
-Nitrogen6x、FRDM-KL25Z、Boe-Bot Robot(車子)、webcam(C310)
+Nitrogen6x、FRDM-KL25Z、Boe-Bot Robot(車子)、webcam(C310) 
+
 ### Schematic or flow diagram of your system 
 板子當作server收集sensor的資料，來判斷是否有天災人禍發生。而client端就可以連上server去看是否有狀況發生或者狀況評估
