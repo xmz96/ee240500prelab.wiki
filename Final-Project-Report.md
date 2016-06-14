@@ -15,12 +15,6 @@
   Maintain a constant distance between ActivityBot and object.
 
 */
-
-#include "simpletools.h"                      // Include simpletools header
-#include "abdrive.h"                          // Include abdrive header
-#include "ping.h"
-#include "servo.h"                            // Include ping header  
-
 int t,distance, setPoint, errorVal, kp, speed;  // Navigation variables
 //void follow(int setPoint, int kp);
 int main()                                    // main function
