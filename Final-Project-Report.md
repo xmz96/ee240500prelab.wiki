@@ -9,8 +9,26 @@
 
 ## Codes
 ### servo的控制部分
-`void go()
-{   high(5);                                  // Set P5 high
+`/*
+  Follow with Ping.c
+
+  Maintain a constant distance between ActivityBot and object.
+
+*/
+
+#include "simpletools.h"                      // Include simpletools header
+#include "abdrive.h"                          // Include abdrive header
+#include "ping.h"
+#include "servo.h"                            // Include ping header  
+
+int t,distance, setPoint, errorVal, kp, speed;  // Navigation variables
+//void follow(int setPoint, int kp);
+int main()                                    // main function
+{ servo_speed(14,0); //initialize at stationary speed=0
+  servo_speed(15,0);
+    kp = -10;                                   // Proportional control
+  while(1)
+  { high(5);                                  // Set P5 high
     pause(1);                                 // Wait for circuit to charge
     t = rc_time(5, 1);                    // Measure decay time on P5
     //print("t = %d\n", t);                     // Display decay time
@@ -23,20 +41,22 @@
      setPoint = 20;//less light,shorter distance,lighten the LED for illumination
     }      
     //print("%c setPoint= %d%c cm",HOME, setPoint, CLREOL);
+  
     distance = ping_cm(8);                    // Measure distance
     //print("%c distance = %d%c cm",HOME, distance, CLREOL);
     errorVal = setPoint - distance;           // Calculate error
     speed = kp * errorVal;                    // Calculate correction speed
     if(speed > 128) speed = 128;              // Limit top speed
     if(speed < -128) speed = -128;
-    //print("%c speed = %d%c cm",HOME, speed, CLREOL);
+    print("%c speed = %d%c cm",HOME, speed, CLREOL);
     //drive_rampStep(speed, speed);             // Use result for following
     servo_setramp(14,1);
     servo_setramp(15,1);
     servo_speed(15,-1*speed);
     servo_speed(14,speed);
-    pause(100);                               // Wait 1/10th of a second  
-}  `
+    pause(100);                               // Wait 1/10th of a second
+   }
+} `
 ### XBee部分
 ` while(1)
   {
