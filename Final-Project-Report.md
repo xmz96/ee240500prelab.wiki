@@ -6,7 +6,7 @@
 先利用ping脚、超声波感测器、servo控制小车与目标保持一定距离。这个功能测试成功后加入光强探测，测试光强探测的灵敏度。测试成功后，根据光强的范围确定另外一个距离，对两个距离分别进行追踪测试。这就完成了小车的追踪功能。最后加入XBee功能，根据小车上XBee接收到的指令决定它开始追踪或者停止追踪。
 
 ## Demo
-
+![](http://a3.qpic.cn/psb?/b8c6c096-1ac5-405c-a484-16ca02532459/oyLKx0Rp9.35EF3C3mk34X.qo66A7pjELgj*ecvQu68!/b/dFoBAAAAAAAA&ek=1&kp=1&pt=0&bo=OASABwAAAAAFAJg!&sce=60-2-2&rf=viewer_311)
 ## Codes
 ### servo的控制部分
 `/*
